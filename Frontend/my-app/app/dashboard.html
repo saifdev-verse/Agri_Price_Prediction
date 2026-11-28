@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Agri Price Intelligence</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        🌱 AGRI PRICE INTELLIGENCE<small>TELANGANA / COMMODITY ANALYTICS</small>
+      </div>
+      <span class="tag">API dashboard</span>
+    </header>
+    <main>
+      <h1>Market intelligence</h1>
+      <p class="muted">Explore prices, weather and supply across ten crops.</p>
+      <div class="filters">
+        <label
+          >Commodity<select id="crop">
+            <option>All</option>
+            <option>Onion</option>
+            <option>Potato</option>
+            <option>Tomato</option>
+            <option>Green Chilli</option>
+            <option>Brinjal</option>
+            <option>Cabbage</option>
+            <option>Cauliflower</option>
+            <option>Carrot</option>
+            <option>Groundnut</option>
+            <option>Paddy</option>
+          </select></label
+        ><label
+          >District<select id="district">
+            <option>All</option>
+          </select></label
+        ><label
+          >Market<select id="market">
+            <option>All</option>
+          </select></label
+        ><label>From<input type="date" id="from" /></label
+        ><label>To<input type="date" id="to" /></label
+        ><button id="reset">Reset filters</button>
+      </div>
+      <p id="connection" role="status">Connecting to backend…</p>
+      <button id="retry">Retry connection</button>
+      <p id="status" role="status"></p>
+      <nav id="tabs"></nav>
+      <section id="metrics" class="metrics"></section>
+      <p id="note" class="muted"></p>
+      <section id="charts" class="charts"></section>
+      <section class="panel">
+        <div class="tablehead">
+          <h2 id="tabletitle">Source records</h2>
+          <button id="export">Export filtered CSV</button>
+        </div>
+        <div id="table" class="scroll"></div>
+      </section>
+    </main>
+    <footer>Source: backend API · Price units to be confirmed.</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
