@@ -1,0 +1,501 @@
+State,District,Market,Commodity,Commodity_ID,Variety,Grade,Arrival_Date,Min_Price,Max_Price,Modal_Price
+Telangana,Hyderabad,Mahboob Manison APMC,Onion,1,Onion,Small,2026-04-25,2356.32,3499.09,3020.93
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Onion,1,Other,Medium,2026-04-29,4902.83,5244.08,5069.9
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Onion,1,Onion,Grade A,2026-06-20,3776.63,4058.51,3924.68
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Onion,1,Onion,Grade A,2026-09-28,3699.32,3952.31,3813.54
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Onion,1,Other,Medium,2026-09-09,3704.18,3945.66,3828.05
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Onion,1,Other,Medium,2026-02-05,4202.29,4448.05,4304.16
+Telangana,Hyderabad,Mahboob Manison APMC,Onion,1,Onion,Small,2026-01-05,2168.8,3293.72,2780.51
+Telangana,Hyderabad,Mahboob Manison APMC,Onion,1,Onion,Small,2026-02-25,2352.46,3622.52,3015.97
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Onion,1,Onion,Grade A,2026-08-28,2858.44,3694.17,3357.19
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Onion,1,Onion,Grade A,2026-10-31,3400.25,3636.05,3515.68
+Telangana,Hyderabad,Mahboob Manison APMC,Onion,1,Onion,Small,2026-07-24,2286.21,3530.87,2931.04
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Onion,1,1st Sort,Grade A,2026-06-16,3906.24,4100.58,3985.35
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Onion,1,1st Sort,Grade A,2026-01-13,4147.12,4434.33,4302.44
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Onion,1,Onion,Grade A,2026-01-15,4423.66,4639.32,4518.53
+Telangana,Hyderabad,Mahboob Manison APMC,Onion,1,Onion,Small,2026-05-24,2097.4,3192.67,2688.98
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Onion,1,1st Sort,Grade A,2026-08-25,3519.2,3708.75,3626.26
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Onion,1,Onion,Grade A,2026-02-06,3889.98,4142.21,4025.44
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Onion,1,Onion,Grade A,2026-05-16,3208.14,4400.06,3887.27
+Telangana,Hyderabad,Mahboob Manison APMC,Onion,1,Onion,Small,2026-11-03,1976.91,3063.1,2534.5
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Onion,1,Onion,Grade A,2026-06-07,4369.4,4672.1,4539.37
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Onion,1,Onion,Grade A,2026-08-01,2929.36,3827.63,3329.9
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Onion,1,Other,Medium,2026-11-04,3560.11,3743.74,3648.53
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Onion,1,1st Sort,Grade A,2026-06-13,3505.13,3702.46,3583.1
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Onion,1,Other,Medium,2026-07-11,3700.92,3895.31,3774.68
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Onion,1,1st Sort,Grade A,2026-08-26,3620.52,3837.71,3746.59
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Onion,1,Other,Medium,2026-05-01,3314.77,3549.35,3449.85
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Onion,1,1st Sort,Grade A,2026-10-06,3488.44,3648.96,3559.4
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Onion,1,Onion,Grade A,2026-06-13,3722.64,3957.53,3850.72
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Onion,1,Other,Medium,2026-09-09,3642.2,3884.38,3761.22
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Onion,1,Onion,Grade A,2026-06-04,3340.27,3559.79,3434.52
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Onion,1,Onion,Grade A,2026-10-05,3487.82,3743.4,3627.83
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Onion,1,Onion,Grade A,2026-11-23,4280.6,4564.18,4440.46
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Onion,1,1st Sort,Grade A,2026-07-16,4063.88,4246.58,4144.58
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Onion,1,Onion,Grade A,2026-10-12,4278.39,4510.2,4373.65
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Onion,1,Other,Medium,2026-06-03,4614.18,4884.8,4698.85
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Onion,1,Onion,Grade A,2026-01-15,3803.15,4051.63,3944.43
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Onion,1,Onion,Grade A,2026-10-31,3352.11,4417.4,3915.83
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Onion,1,1st Sort,Grade A,2026-07-02,3816.67,4057.28,3947.92
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Onion,1,1st Sort,Grade A,2026-06-19,3481.42,3696.71,3604.55
+Telangana,Hyderabad,Mahboob Manison APMC,Onion,1,Onion,Small,2026-10-24,1828.01,2795.41,2343.6
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Onion,1,Other,Medium,2026-04-20,3685.49,3892.11,3768.96
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Onion,1,Onion,Grade A,2026-05-27,4127.08,4360.92,4210.92
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Onion,1,1st Sort,Grade A,2026-06-26,4353.49,4602.69,4452.86
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Onion,1,1st Sort,Grade A,2026-03-01,3472.28,3713.46,3602.67
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Onion,1,1st Sort,Grade A,2026-10-29,3990.37,4247.08,4086.63
+Telangana,Hyderabad,Mahboob Manison APMC,Onion,1,Onion,Large,2026-04-28,4307.34,5211.8,4707.81
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Onion,1,1st Sort,Grade A,2026-06-06,3858.4,4074.68,3959.58
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Onion,1,1st Sort,Grade A,2026-10-15,3799.75,3972.65,3905.76
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Onion,1,Onion,Grade A,2026-08-28,3499.52,3671.15,3599.38
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Onion,1,Other,Medium,2026-10-21,3461.48,3727.99,3599.24
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Potato,2,Potato,Grade A,2026-03-10,1628.54,1713.93,1673.56
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Potato,2,Red Nanital,Grade A,2026-11-12,1523.95,2282.29,1953.79
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Potato,2,Potato,Grade A,2026-10-15,1661.82,1758.23,1716.79
+Telangana,Ranga Reddy,Shankarapally APMC,Potato,2,Potato,Local,2026-09-16,1542.28,1784.97,1678.47
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Potato,2,Other,Medium,2026-08-02,1515.53,1616.41,1561.09
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Potato,2,Other,Medium,2026-04-10,1549.65,1655.12,1604.8
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Potato,2,Other,Medium,2026-02-21,1448.54,1553.89,1499.15
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Potato,2,Other,Medium,2026-08-31,1861.97,1967.68,1900.98
+Telangana,Nalgonda,Venkateswarnagar APMC,Potato,2,Local,Grade A,2026-07-08,1576.23,1858.13,1721.23
+Telangana,Ranga Reddy,Shankarapally APMC,Potato,2,Potato,Local,2026-04-01,1766.13,2062.78,1916.44
+Telangana,Nalgonda,Venkateswarnagar APMC,Potato,2,Local,Grade A,2026-11-10,1458.65,1707.92,1579.32
+Telangana,Ranga Reddy,Shankarapally APMC,Potato,2,Potato,Local,2026-04-19,2382.05,2683.15,2558.92
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Potato,2,Potato,Grade A,2026-08-16,1571.11,1650.81,1610.32
+Telangana,Hyderabad,Mahboob Manison APMC,Potato,2,Potato,Medium,2026-05-17,2910.92,4372.96,3673.13
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Potato,2,Potato,Grade A,2026-07-19,1558.49,1649.27,1596.59
+Telangana,Hyderabad,Mahboob Manison APMC,Potato,2,Potato,Medium,2026-08-13,2583.04,3636.96,2984.4
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Potato,2,Potato,Grade A,2026-10-30,1522.59,1612.09,1579.81
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Potato,2,Potato,Grade A,2026-09-19,1963.78,2119.04,2047.59
+Telangana,Ranga Reddy,Shankarapally APMC,Potato,2,Potato,Local,2026-11-14,1484.0,1685.12,1563.07
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Potato,2,Potato,Grade A,2026-06-29,1681.84,1782.44,1738.74
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Potato,2,Red Nanital,Local,2026-04-24,3208.2,3398.25,3307.68
+Telangana,Ranga Reddy,Shankarapally APMC,Potato,2,Potato,Local,2026-06-09,1680.42,1928.64,1804.51
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Potato,2,Potato,Grade A,2026-11-27,1737.34,1824.55,1781.84
+Telangana,Nalgonda,Venkateswarnagar APMC,Potato,2,Local,Grade A,2026-09-02,1376.21,1586.95,1483.36
+Telangana,Nalgonda,Venkateswarnagar APMC,Potato,2,Local,Grade A,2026-11-16,1603.38,1851.27,1693.6
+Telangana,Ranga Reddy,Shankarapally APMC,Potato,2,Potato,Local,2026-03-04,2033.08,2333.1,2191.87
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Potato,2,Red Nanital,Grade A,2026-03-27,1708.07,2587.82,2141.95
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Potato,2,Red Nanital,Local,2026-11-23,3065.56,3264.24,3175.4
+Telangana,Hyderabad,Mahboob Manison APMC,Potato,2,Potato,Medium,2026-05-10,2442.64,3620.98,2968.01
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Potato,2,Other,Medium,2026-09-15,1612.84,1688.16,1655.58
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Potato,2,Potato,Grade A,2026-07-21,1735.93,1842.11,1788.14
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Potato,2,Red Nanital,Grade A,2026-03-26,1923.88,3009.15,2466.52
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Potato,2,Potato,Grade A,2026-03-01,1684.37,1776.15,1733.9
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Potato,2,Potato,Grade A,2026-09-28,1614.19,1719.88,1655.26
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Potato,2,Potato,Grade A,2026-08-19,2070.05,2198.13,2143.76
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Potato,2,Other,Medium,2026-03-11,1997.87,2073.42,2038.78
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Potato,2,Potato,Grade A,2026-04-06,1740.27,1845.01,1786.06
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Potato,2,Potato,Grade A,2026-10-31,1528.37,1599.01,1559.77
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Potato,2,Potato,Grade A,2026-03-27,1824.87,1915.56,1866.15
+Telangana,Ranga Reddy,Shankarapally APMC,Potato,2,Potato,Local,2026-08-04,1859.23,2110.77,1988.76
+Telangana,Nalgonda,Venkateswarnagar APMC,Potato,2,Local,Grade A,2026-03-31,1455.05,1709.16,1604.27
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Potato,2,Potato,Grade A,2026-02-08,1799.27,1884.96,1841.7
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Potato,2,Other,Medium,2026-03-02,1719.01,1839.9,1790.81
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Potato,2,Potato,Grade A,2026-02-07,2037.98,2193.86,2117.89
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Potato,2,Red Nanital,Local,2026-01-15,3238.77,3398.51,3297.32
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Potato,2,Potato,Grade A,2026-03-15,1811.93,1927.29,1875.49
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Potato,2,Red Nanital,Grade A,2026-05-29,1817.46,2842.69,2330.07
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Potato,2,Other,Medium,2026-07-26,1590.1,1688.87,1648.2
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Potato,2,Red Nanital,Grade A,2026-02-17,1794.53,2749.32,2253.87
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Potato,2,Potato,Grade A,2026-01-13,1655.15,1769.85,1712.69
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Tomato,3,Local,Local,2026-09-07,2752.64,3007.51,2841.84
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Tomato,3,Local,Grade A,2026-07-20,1198.16,1826.93,1497.48
+Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",Tomato,3,Deshi,FAQ,2026-01-08,3384.22,3614.02,3484.64
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Tomato,3,Deshi,Grade A,2026-06-16,2011.61,2160.33,2089.63
+Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",Tomato,3,Deshi,FAQ,2026-09-13,3250.34,3394.95,3319.24
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Tomato,3,Local,Local,2026-01-16,3098.46,3399.18,3214.65
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Tomato,3,Local,Grade A,2026-05-03,1605.27,2510.81,2058.04
+Telangana,Nalgonda,Venkateswarnagar APMC,Tomato,3,Local,Local,2026-02-05,1723.35,2239.03,1959.41
+Telangana,Khammam,"Sattupalli (Ramalayam),RBZ",Tomato,3,Tomato,FAQ,2026-09-21,3135.58,3337.44,3241.37
+Telangana,Nalgonda,Venkateswarnagar APMC,Tomato,3,Local,Local,2026-10-04,1683.86,2187.55,1918.65
+Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",Tomato,3,Deshi,FAQ,2026-07-22,3152.89,3362.76,3255.47
+Telangana,Ranga Reddy,Shankarapally APMC,Tomato,3,Local,Local,2026-10-22,1242.96,1944.12,1593.54
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Tomato,3,Other,Grade A,2026-09-09,1736.7,1818.7,1786.67
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Tomato,3,Local,Local,2026-05-18,2686.38,2989.65,2756.41
+Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",Tomato,3,Deshi,FAQ,2026-10-17,3193.52,3423.64,3315.58
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Tomato,3,Deshi,Grade A,2026-06-21,1880.37,1998.21,1959.7
+Telangana,Ranga Reddy,Shankarapally APMC,Tomato,3,Local,Local,2026-11-07,1017.23,1591.05,1304.14
+Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",Tomato,3,Deshi,FAQ,2026-01-05,3240.94,3390.47,3319.66
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Tomato,3,Other,Medium,2026-11-27,1517.15,1601.65,1561.7
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Tomato,3,Deshi,Grade A,2026-10-19,1883.47,1990.57,1934.23
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Tomato,3,Other,Grade A,2026-03-13,1954.1,2044.65,1988.05
+Telangana,Nalgonda,Venkateswarnagar APMC,Tomato,3,Local,Local,2026-08-24,1708.37,2262.29,1986.14
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Tomato,3,Local,Local,2026-04-23,3021.59,3401.55,3139.88
+Telangana,Nalgonda,Venkateswarnagar APMC,Tomato,3,Local,Local,2026-08-04,1644.38,2043.28,1835.65
+Telangana,Khammam,"Pavilion Ground,Khammam,RBZ",Tomato,3,Deshi,FAQ,2026-06-27,3224.75,3459.59,3359.61
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Tomato,3,Deshi,Grade A,2026-10-12,1493.07,1590.88,1534.69
+Telangana,Ranga Reddy,Shankarapally APMC,Tomato,3,Local,Local,2026-10-26,1030.5,1611.81,1321.15
+Telangana,Nalgonda,Venkateswarnagar APMC,Tomato,3,Local,Local,2026-07-14,1734.63,2257.94,2015.72
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Tomato,3,Deshi,Grade A,2026-10-02,1637.76,1736.98,1683.27
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Tomato,3,Other,Medium,2026-09-06,1850.2,1991.47,1907.05
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Tomato,3,Other,Medium,2026-05-19,1788.98,1879.51,1838.36
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Tomato,3,Other,Medium,2026-11-08,1689.45,1815.52,1749.15
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Tomato,3,Local,Grade A,2026-04-07,1246.59,1949.8,1598.2
+Telangana,Nalgonda,Venkateswarnagar APMC,Tomato,3,Local,Local,2026-02-04,1426.32,1817.28,1609.52
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Tomato,3,Other,Grade A,2026-11-18,1859.27,1971.61,1893.15
+Telangana,Ranga Reddy,Shankarapally APMC,Tomato,3,Local,Local,2026-06-05,1208.4,1890.06,1549.23
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Tomato,3,Local,Grade A,2026-07-26,1281.0,2003.62,1642.31
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,3,Deshi,Local,2026-10-03,2246.24,2359.44,2296.04
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Tomato,3,Deshi,Grade A,2026-10-07,1718.51,1814.69,1772.15
+Telangana,Khammam,"Sattupalli (Ramalayam),RBZ",Tomato,3,Tomato,FAQ,2026-06-05,3351.18,3578.46,3445.84
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Tomato,3,Local,Local,2026-09-18,2785.65,3117.17,2867.25
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Tomato,3,Deshi,Grade A,2026-01-09,1906.28,2039.08,1977.49
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Tomato,3,Deshi,Local,2026-05-15,3072.45,3226.22,3155.98
+Telangana,Nalgonda,Venkateswarnagar APMC,Tomato,3,Local,Local,2026-06-24,1419.75,1871.78,1673.42
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Tomato,3,Tomato,Local,2026-07-23,1637.0,1712.22,1676.87
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Tomato,3,Other,Medium,2026-02-11,1855.65,1988.05,1926.14
+Telangana,Ranga Reddy,Shankarapally APMC,Tomato,3,Local,Local,2026-04-25,1181.15,1847.43,1514.29
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Tomato,3,Deshi,Grade A,2026-07-10,1988.78,2145.69,2069.62
+Telangana,Nalgonda,Venkateswarnagar APMC,Tomato,3,Local,Local,2026-02-06,1535.18,1972.15,1724.04
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Tomato,3,Local,Grade A,2026-07-16,1234.13,1930.3,1582.22
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Green Chilli,4,Green Chilly,Grade A,2026-07-01,3333.02,3524.17,3429.28
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Green Chilli,4,Other,Medium,2026-09-28,3096.37,3285.03,3184.58
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Green Chilli,4,Green Chilly,Grade A,2026-09-06,3135.3,3321.75,3239.95
+Telangana,Ranga Reddy,Shankarapally APMC,Green Chilli,4,Green Chilly,Local,2026-11-19,4997.72,5993.65,5435.66
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Green Chilli,4,Other,Medium,2026-04-25,3620.85,3793.9,3712.89
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Green Chilli,4,Other,Medium,2026-10-06,2515.58,2676.82,2581.87
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Green Chilli,4,Green Chilly,Grade A,2026-06-26,2968.46,3139.41,3048.77
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Green Chilli,4,Other,Medium,2026-01-03,3398.77,3615.62,3506.94
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Green Chilli,4,Green Chilly,Grade A,2026-05-18,4004.16,5312.45,4550.36
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Green Chilli,4,Green Chilly,Grade A,2026-08-30,3147.29,4344.52,3714.1
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Green Chilli,4,Green Chilly,Grade A,2026-03-20,3481.85,3669.03,3593.08
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Green Chilli,4,Green Chilly,Grade A,2026-05-23,3518.91,3697.02,3631.0
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Green Chilli,4,Green Chilly,Local,2026-10-14,5782.56,6243.23,5978.14
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Green Chilli,4,Green Chilly,Grade A,2026-10-14,3063.72,3271.91,3188.11
+Telangana,Nalgonda,Venkateswarnagar APMC,Green Chilli,4,Green Chilly,Local,2026-08-30,2852.51,3234.7,3037.7
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Green Chilli,4,Other,Medium,2026-10-06,2928.95,3107.08,3019.95
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Green Chilli,4,Other,Medium,2026-06-30,3710.29,3965.42,3842.59
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Green Chilli,4,Green Chilly,Grade A,2026-02-04,3517.41,3783.74,3648.18
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Green Chilli,4,Green Chilly,Grade A,2026-06-09,3476.54,3695.74,3585.86
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Green Chilli,4,Other,Medium,2026-03-11,3955.51,4200.85,4100.18
+Telangana,Ranga Reddy,Shankarapally APMC,Green Chilli,4,Green Chilly,Local,2026-05-15,6156.38,7243.95,6704.09
+Telangana,Nalgonda,Venkateswarnagar APMC,Green Chilli,4,Green Chilly,Local,2026-02-05,2749.6,3213.76,2961.95
+Telangana,Nalgonda,Venkateswarnagar APMC,Green Chilli,4,Green Chilly,Local,2026-06-18,2881.31,3414.25,3182.98
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Green Chilli,4,Green Chilly,Grade A,2026-07-13,3368.48,3556.05,3461.68
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Green Chilli,4,Green Chilly,Grade A,2026-01-20,3959.19,4173.97,4048.79
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Green Chilli,4,Green Chilly,Grade A,2026-01-13,3517.74,4716.03,4106.97
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Green Chilli,4,Green Chilly,Local,2026-10-24,6382.02,6861.7,6627.75
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Green Chilli,4,Green Chilly,Grade A,2026-06-03,3874.62,4145.53,4039.55
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Green Chilli,4,Green Chilly,Grade A,2026-08-08,2705.87,2874.0,2801.36
+Telangana,Ranga Reddy,Shankarapally APMC,Green Chilli,4,Green Chilly,Local,2026-07-05,4512.83,5673.86,5119.7
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Green Chilli,4,Green Chilly,Grade A,2026-05-03,3676.98,4931.1,4427.18
+Telangana,Nalgonda,Venkateswarnagar APMC,Green Chilli,4,Green Chilly,Local,2026-05-29,3280.03,3782.05,3481.05
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Green Chilli,4,Green Chilly,Grade A,2026-09-27,3161.58,4382.26,3777.02
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Green Chilli,4,Green Chilly,Grade A,2026-10-26,3302.7,3563.35,3441.1
+Telangana,Ranga Reddy,Shankarapally APMC,Green Chilli,4,Green Chilly,Local,2026-09-29,4506.62,5612.2,5095.75
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Green Chilli,4,Green Chilly,Grade A,2026-08-23,3060.41,3205.56,3134.62
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Green Chilli,4,Green Chilly,Local,2026-09-03,6344.63,6930.75,6610.41
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Green Chilli,4,Green Chilly,Grade A,2026-10-22,2848.67,3020.69,2937.37
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Green Chilli,4,Green Chilly,Grade A,2026-01-29,3537.53,3754.58,3640.37
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Green Chilli,4,Green Chilly,Local,2026-03-07,5640.9,5966.41,5829.43
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Green Chilli,4,Green Chilly,Local,2026-01-15,6698.27,7271.1,6932.34
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Green Chilli,4,Green Chilly,Grade A,2026-10-18,2822.44,3007.18,2932.7
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Green Chilli,4,Green Chilly,Grade A,2026-06-24,3135.03,3332.64,3239.92
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Green Chilli,4,Green Chilly,Grade A,2026-04-30,4017.51,4266.8,4117.03
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Green Chilli,4,Green Chilly,Local,2026-10-04,4459.9,4702.71,4583.84
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Green Chilli,4,Green Chilly,Grade A,2026-02-17,3029.29,3219.27,3115.24
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Green Chilli,4,Other,Medium,2026-11-15,2918.57,3094.57,3029.68
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Green Chilli,4,Green Chilly,Grade A,2026-03-13,3673.26,3879.24,3773.24
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Green Chilli,4,Green Chilly,Local,2026-01-11,7346.88,7976.56,7623.49
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Green Chilli,4,Green Chilly,Local,2026-06-01,5038.2,5331.71,5196.93
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Brinjal,5,Brinjal,Grade A,2026-08-08,2013.41,2112.72,2073.11
+Telangana,Nalgonda,Venkateswarnagar APMC,Brinjal,5,Brinjal,Local,2026-01-11,2424.12,2689.64,2560.91
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Brinjal,5,Brinjal,Grade A,2026-08-10,2002.46,2720.84,2342.9
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Brinjal,5,Brinjal,Grade A,2026-01-14,1892.76,2682.93,2350.94
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Brinjal,5,Brinjal,Local,2026-09-23,4754.19,5114.56,4938.37
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Brinjal,5,Brinjal,Grade A,2026-06-04,2066.55,2164.76,2113.28
+Telangana,Nalgonda,Venkateswarnagar APMC,Brinjal,5,Brinjal,Local,2026-10-27,2146.67,2429.8,2274.36
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Brinjal,5,Brinjal,Grade A,2026-03-04,2716.53,2918.92,2821.39
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Brinjal,5,Brinjal,Grade A,2026-04-03,2170.5,3265.89,2676.96
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Brinjal,5,Brinjal,Grade A,2026-10-16,2320.06,2469.63,2401.59
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Brinjal,5,Brinjal,Grade A,2026-10-12,2022.34,2147.81,2071.71
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Brinjal,5,Arkasheela Mattigulla,Local,2026-03-27,3942.34,4192.86,4050.18
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Brinjal,5,Brinjal,Grade A,2026-06-09,1995.98,2100.13,2051.88
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Brinjal,5,Brinjal,Grade A,2026-08-03,1919.95,2655.28,2245.27
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Brinjal,5,Brinjal,Local,2026-05-14,6171.49,6616.91,6387.62
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Brinjal,5,Brinjal,Grade A,2026-10-14,1711.86,2484.66,2141.4
+Telangana,Nalgonda,Venkateswarnagar APMC,Brinjal,5,Brinjal,Local,2026-08-11,2383.26,2602.82,2486.52
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Brinjal,5,Brinjal,Grade A,2026-08-21,2257.9,2378.01,2302.52
+Telangana,Nalgonda,Venkateswarnagar APMC,Brinjal,5,Brinjal,Local,2026-04-15,2483.86,2787.27,2598.62
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Brinjal,5,Brinjal,Grade A,2026-02-23,1999.18,3016.5,2510.5
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Brinjal,5,Brinjal,Local,2026-07-31,5563.12,6063.16,5776.79
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Brinjal,5,Brinjal,Local,2026-11-24,5421.14,5945.78,5653.07
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Brinjal,5,Brinjal,Local,2026-04-21,5718.25,6152.29,5855.93
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Brinjal,5,Brinjal,Grade A,2026-04-22,2457.56,2616.28,2551.87
+Telangana,Nalgonda,Venkateswarnagar APMC,Brinjal,5,Brinjal,Local,2026-01-13,2396.29,2617.18,2489.32
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Brinjal,5,Brinjal,Local,2026-06-05,6354.82,6782.15,6468.26
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Brinjal,5,Brinjal,Grade A,2026-04-12,2289.53,2397.46,2345.26
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Brinjal,5,Brinjal,Grade A,2026-07-17,2201.94,2379.63,2293.41
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Brinjal,5,Brinjal,Grade A,2026-11-24,1915.22,2802.09,2453.93
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Brinjal,5,Brinjal,Grade A,2026-04-23,2453.41,2618.14,2545.39
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Brinjal,5,Brinjal,Local,2026-08-19,4836.81,5180.61,4973.87
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Brinjal,5,Brinjal,Grade A,2026-04-20,2264.21,2387.68,2326.31
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Brinjal,5,Other,Medium,2026-08-31,2122.2,2258.32,2181.05
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Brinjal,5,Brinjal,Grade A,2026-01-08,1881.11,2824.13,2329.98
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Brinjal,5,Brinjal,Local,2026-10-27,5340.66,5644.85,5443.23
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Brinjal,5,Brinjal,Local,2026-06-25,5299.94,5647.51,5433.36
+Telangana,Nalgonda,Venkateswarnagar APMC,Brinjal,5,Brinjal,Local,2026-05-13,1808.51,2037.56,1919.88
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Brinjal,5,Brinjal,Grade A,2026-07-14,2346.0,2493.03,2419.68
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Brinjal,5,Brinjal,Grade A,2026-07-25,2410.98,2580.07,2492.83
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Brinjal,5,Brinjal,Local,2026-05-31,5453.94,5910.55,5670.75
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Brinjal,5,Brinjal,Local,2026-02-26,6677.55,7229.37,6865.88
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Brinjal,5,Brinjal,Local,2026-10-11,6369.79,6846.55,6530.66
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Brinjal,5,Other,Medium,2026-04-02,2572.25,2738.39,2632.06
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Brinjal,5,Other,Medium,2026-07-12,1876.01,1959.11,1922.1
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Brinjal,5,Brinjal,Local,2026-06-21,6457.4,6887.25,6599.94
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Brinjal,5,Brinjal,Grade A,2026-07-06,2210.96,2354.9,2276.08
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Brinjal,5,Other,Medium,2026-01-17,2535.35,2706.06,2623.07
+Telangana,Nalgonda,Venkateswarnagar APMC,Brinjal,5,Brinjal,Local,2026-03-12,2503.69,2798.85,2650.19
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Brinjal,5,Brinjal,Grade A,2026-03-06,2241.69,2361.79,2294.57
+Telangana,Nalgonda,Venkateswarnagar APMC,Brinjal,5,Brinjal,Local,2026-01-12,2247.77,2504.23,2356.53
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Cabbage,6,Cabbage,Grade A,2026-02-24,1121.46,1183.02,1144.26
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Cabbage,6,Cabbage,Local,2026-08-13,4969.27,5411.3,5065.74
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Cabbage,6,Cabbage,Grade A,2026-04-30,1049.86,1097.23,1069.43
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Cabbage,6,Cabbage,Local,2026-07-25,4751.57,5084.99,4862.85
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Cabbage,6,Cabbage,Local,2026-11-21,2995.95,3179.04,3069.77
+Telangana,Nalgonda,Venkateswarnagar APMC,Cabbage,6,Cabbage,Grade A,2026-04-25,1175.43,1471.3,1302.81
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Cabbage,6,Cabbage,Local,2026-03-04,5834.67,6449.18,6052.0
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cabbage,6,Cabbage,Grade A,2026-07-16,861.1,920.94,890.99
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cabbage,6,Cabbage,Grade A,2026-02-05,955.54,1013.07,985.3
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cabbage,6,Cabbage,Grade A,2026-07-22,1012.13,1071.43,1040.23
+Telangana,Nalgonda,Venkateswarnagar APMC,Cabbage,6,Cabbage,Grade A,2026-04-27,1067.97,1331.71,1201.61
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Cabbage,6,Cabbage,Grade A,2026-06-08,1045.84,1108.46,1077.13
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Cabbage,6,Cabbage,Grade A,2026-08-30,1665.18,2573.43,2134.84
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Cabbage,6,Other,Medium,2026-01-20,1084.59,1135.07,1108.94
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cabbage,6,Cabbage,Grade A,2026-11-12,886.06,941.8,914.36
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Cabbage,6,Cabbage,Grade A,2026-02-26,1238.72,1327.42,1278.82
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cabbage,6,Cabbage,Grade A,2026-11-23,1034.82,1093.89,1064.89
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Cabbage,6,Cabbage,Local,2026-01-19,3118.42,3332.89,3204.1
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Cabbage,6,Cabbage,Local,2026-03-26,3053.75,3214.99,3143.33
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cabbage,6,Cabbage,Grade A,2026-04-13,979.97,1038.97,1009.28
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Cabbage,6,Cabbage,Local,2026-04-20,5063.65,5537.91,5236.83
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Cabbage,6,Other,Medium,2026-07-15,1063.28,1140.58,1103.53
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cabbage,6,Cabbage,Grade A,2026-10-03,947.69,995.7,973.28
+Telangana,Nalgonda,Venkateswarnagar APMC,Cabbage,6,Cabbage,Grade A,2026-10-11,838.86,1055.41,943.68
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Cabbage,6,Cabbage,Grade A,2026-03-01,1111.42,1178.5,1148.75
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cabbage,6,Cabbage,Grade A,2026-02-20,1019.45,1100.54,1055.92
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Cabbage,6,Cabbage,Local,2026-11-09,2599.93,2734.84,2650.82
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Cabbage,6,Cabbage,Local,2026-01-15,3201.42,3367.67,3288.16
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Cabbage,6,Cabbage,Local,2026-10-16,4417.65,4731.14,4522.98
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Cabbage,6,Cabbage,Grade A,2026-11-10,1545.97,2418.05,1982.01
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Cabbage,6,Other,Medium,2026-03-10,1057.93,1127.38,1091.33
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Cabbage,6,Cabbage,Grade A,2026-07-02,1184.81,1275.32,1225.74
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Cabbage,6,Cabbage,Grade A,2026-07-22,1561.22,2418.86,2001.57
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Cabbage,6,Cabbage,Grade A,2026-07-10,1085.73,1176.79,1132.39
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cabbage,6,Cabbage,Grade A,2026-05-09,1272.12,1341.41,1308.84
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cabbage,6,Cabbage,Grade A,2026-02-03,1249.49,1343.92,1289.82
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cabbage,6,Cabbage,Grade A,2026-05-26,1107.86,1191.34,1145.58
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cabbage,6,Cabbage,Grade A,2026-06-24,1084.46,1148.28,1111.95
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Cabbage,6,Cabbage,Local,2026-04-06,5271.89,5679.78,5403.15
+Telangana,Nalgonda,Venkateswarnagar APMC,Cabbage,6,Cabbage,Grade A,2026-10-15,1032.13,1319.14,1171.22
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Cabbage,6,Cabbage,Grade A,2026-03-29,1115.35,1168.92,1137.18
+Telangana,Nalgonda,Venkateswarnagar APMC,Cabbage,6,Cabbage,Grade A,2026-07-20,913.58,1181.75,1051.57
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Cabbage,6,Cabbage,Grade A,2026-03-26,1265.85,1328.58,1292.72
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cabbage,6,Cabbage,Grade A,2026-04-28,1330.76,1404.43,1371.13
+Telangana,Nalgonda,Venkateswarnagar APMC,Cabbage,6,Cabbage,Grade A,2026-01-27,843.74,1078.58,959.06
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Cabbage,6,Cabbage,Local,2026-03-16,2721.43,2937.65,2830.63
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Cabbage,6,Cabbage,Grade A,2026-06-19,1122.0,1181.78,1151.19
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Cabbage,6,Cabbage,Local,2026-10-31,4716.17,5094.12,4836.64
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cabbage,6,Cabbage,Grade A,2026-02-11,1149.18,1203.68,1180.69
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Cabbage,6,Cabbage,Grade A,2026-11-14,1447.39,2262.12,1855.63
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cauliflower,7,Cauliflower,Grade A,2026-05-28,1632.3,1731.31,1693.0
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Cauliflower,7,African Sarson,Grade A,2026-04-14,2932.14,4237.47,3475.01
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Cauliflower,7,Cauliflower,Grade A,2026-04-28,2110.81,2233.25,2168.93
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cauliflower,7,Cauliflower,Grade A,2026-06-11,1615.42,1734.6,1680.22
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Cauliflower,7,Cauliflower,Medium,2026-09-16,1539.38,1627.37,1575.46
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Cauliflower,7,African Sarson,Grade A,2026-06-28,2162.39,2892.68,2506.64
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cauliflower,7,Cauliflower,Grade A,2026-08-17,1802.24,1886.6,1849.82
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Cauliflower,7,Cauliflower,Local,2026-11-14,2667.52,2801.31,2718.27
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cauliflower,7,Cauliflower,Grade A,2026-04-25,1753.36,1853.45,1816.67
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cauliflower,7,Cauliflower,Grade A,2026-08-11,1448.01,1542.01,1485.3
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Cauliflower,7,African Sarson,Grade A,2026-04-24,2556.59,3718.52,3277.68
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cauliflower,7,Cauliflower,Grade A,2026-08-10,1702.55,1796.13,1758.52
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Cauliflower,7,African Sarson,Grade A,2026-01-24,2462.41,3619.02,3156.93
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cauliflower,7,Cauliflower,Grade A,2026-04-07,1620.39,1752.63,1680.61
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Cauliflower,7,Cauliflower,Grade A,2026-10-30,1972.83,2095.08,2057.06
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Cauliflower,7,Cauliflower,Grade A,2026-09-07,1865.05,1983.43,1931.72
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Cauliflower,7,Cauliflower,Local,2026-09-26,2548.48,2672.4,2598.36
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cauliflower,7,Cauliflower,Grade A,2026-09-12,1647.18,1770.54,1711.79
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Cauliflower,7,Cauliflower,Grade A,2026-07-27,1913.07,2004.96,1965.43
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cauliflower,7,Cauliflower,Grade A,2026-01-27,1659.0,1770.27,1721.72
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cauliflower,7,Cauliflower,Grade A,2026-11-18,1660.21,1769.26,1716.76
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Cauliflower,7,Cauliflower,Local,2026-05-21,3240.48,3445.48,3320.51
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Cauliflower,7,Cauliflower,Grade A,2026-04-22,1715.02,1850.4,1780.09
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Cauliflower,7,Cauliflower,Grade A,2026-08-09,1596.48,1677.14,1629.32
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Cauliflower,7,Cauliflower,Local,2026-07-24,2900.38,3105.82,3012.1
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Cauliflower,7,Cauliflower,Grade A,2026-09-27,1819.06,1933.24,1868.73
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Cauliflower,7,African Sarson,Grade A,2026-01-30,2544.69,3619.9,3202.68
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Cauliflower,7,Cauliflower,Local,2026-05-26,3847.56,4141.5,3991.29
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Cauliflower,7,Cauliflower,Local,2026-03-03,4910.87,5403.82,5108.09
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Cauliflower,7,Cauliflower,Grade A,2026-09-29,1600.95,1723.73,1663.42
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Cauliflower,7,Cauliflower,Grade A,2026-10-13,1718.61,1841.32,1778.01
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Cauliflower,7,Cauliflower,Grade A,2026-05-07,1946.53,2083.56,2008.09
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Cauliflower,7,Cauliflower,Grade A,2026-08-24,1528.32,1616.12,1557.66
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cauliflower,7,Cauliflower,Grade A,2026-05-25,1644.59,1723.75,1684.43
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Cauliflower,7,African Sarson,Grade A,2026-09-30,2252.38,3355.61,2750.5
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Cauliflower,7,Cauliflower,Local,2026-01-27,3184.79,3455.86,3320.08
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Cauliflower,7,Cauliflower,Grade A,2026-05-16,1937.38,2062.22,1997.28
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cauliflower,7,Cauliflower,Grade A,2026-11-08,1807.63,1918.62,1852.73
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Cauliflower,7,Cauliflower,Local,2026-09-11,3993.21,4375.2,4147.23
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Cauliflower,7,Cauliflower,Grade A,2026-06-24,1562.6,1657.31,1618.02
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Cauliflower,7,Cauliflower,Medium,2026-01-04,1722.51,1826.65,1789.61
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Cauliflower,7,Cauliflower,Medium,2026-07-01,1868.62,1979.75,1939.73
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Cauliflower,7,Cauliflower,Grade A,2026-04-06,1922.23,2018.84,1978.11
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cauliflower,7,Cauliflower,Grade A,2026-11-07,1777.84,1872.08,1812.99
+Telangana,Mahbubnagar,Mahabubnagar(Rythu Bazar),Cauliflower,7,Cauliflower,Local,2026-01-15,2868.06,3053.37,2944.03
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Cauliflower,7,Cauliflower,Grade A,2026-04-04,1652.6,1775.14,1720.31
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Cauliflower,7,Cauliflower,Local,2026-02-06,5301.05,5801.34,5530.18
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Cauliflower,7,Cauliflower,Grade A,2026-04-28,1728.27,1851.51,1788.56
+Telangana,Adilabad,Adilabad (Rythu Bazar) ,Cauliflower,7,Cauliflower,Local,2026-09-30,5093.32,5443.17,5240.3
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Cauliflower,7,Cauliflower,Medium,2026-02-26,1801.72,1928.43,1874.83
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Carrot,8,Other,Medium,2026-09-13,1745.51,1862.94,1819.61
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Carrot,8,Carrot,Grade A,2026-02-01,1742.51,1863.28,1801.89
+Telangana,Nalgonda,Venkateswarnagar APMC,Carrot,8,Carrot,Grade A,2026-06-29,2027.4,2315.25,2151.91
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Carrot,8,Other,Medium,2026-04-05,1854.47,1959.57,1908.86
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Carrot,8,Other,Medium,2026-04-09,2092.45,2185.1,2125.69
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Carrot,8,Other,Medium,2026-05-28,2061.84,2164.56,2103.48
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Carrot,8,Carrot,Grade A,2026-07-02,2250.54,2386.7,2336.76
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Carrot,8,Carrot,Grade A,2026-01-27,1623.83,1713.33,1672.24
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Carrot,8,Carrot,Grade A,2026-02-27,1935.37,2055.75,1996.52
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Carrot,8,Carrot,Grade A,2026-09-13,1573.94,1662.7,1619.17
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Carrot,8,Carrot,Grade A,2026-07-30,1899.29,2021.25,1965.44
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Carrot,8,Carrot,Grade A,2026-07-24,1839.61,1959.37,1893.03
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Carrot,8,Carrot,Grade A,2026-04-22,2647.12,3861.79,3268.93
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Carrot,8,Carrot,Grade A,2026-01-17,2011.02,2167.2,2084.64
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Carrot,8,Other,Medium,2026-10-06,1466.03,1547.92,1515.67
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Carrot,8,Other,Medium,2026-01-22,2165.79,2287.13,2213.58
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Carrot,8,Carrot,Grade A,2026-11-15,1717.0,1826.24,1770.72
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Carrot,8,Carrot,Grade A,2026-04-30,2513.77,3678.13,3101.78
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Carrot,8,Carrot,Grade A,2026-09-03,1448.35,1534.0,1493.81
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Carrot,8,Carrot,Grade A,2026-05-25,1979.31,2113.55,2052.31
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Carrot,8,Carrot,Grade A,2026-06-23,1832.96,1923.12,1864.8
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Carrot,8,Carrot,Grade A,2026-02-26,3073.73,4403.29,3615.62
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Carrot,8,Other,Medium,2026-06-22,1712.38,1847.11,1777.11
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Carrot,8,Carrot,Grade A,2026-04-03,2028.46,2118.54,2068.88
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Carrot,8,Carrot,Grade A,2026-08-01,1615.44,1708.71,1670.02
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Carrot,8,Carrot,Grade A,2026-03-07,1704.21,1841.72,1772.12
+Telangana,Nalgonda,Venkateswarnagar APMC,Carrot,8,Carrot,Grade A,2026-11-26,1791.54,2042.48,1918.73
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Carrot,8,Carrot,Grade A,2026-02-03,1918.34,2054.71,1983.36
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Carrot,8,Other,Medium,2026-09-11,1771.94,1860.27,1820.22
+Telangana,Hyderabad,RYTHU BAZAR ERRAGADDA,Carrot,8,Carrot,Grade A,2026-11-01,1845.75,1983.09,1907.41
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Carrot,8,Carrot,Grade A,2026-08-22,1760.2,1885.02,1819.2
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Carrot,8,Carrot,Grade A,2026-03-02,2101.5,2197.34,2152.08
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Carrot,8,Carrot,Grade A,2026-11-10,1569.17,1671.41,1619.39
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Carrot,8,Other,Medium,2026-08-23,1951.52,2043.09,1998.47
+Telangana,Nalgonda,Venkateswarnagar APMC,Carrot,8,Carrot,Grade A,2026-03-27,1622.3,1811.24,1717.33
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Carrot,8,Carrot,Grade A,2026-07-25,2184.79,3165.25,2694.16
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Carrot,8,Carrot,Grade A,2026-03-30,2350.54,3567.75,2934.11
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Carrot,8,Carrot,Grade A,2026-08-03,2006.8,2874.71,2500.14
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Carrot,8,Carrot,Grade A,2026-03-31,1831.46,1974.47,1903.84
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Carrot,8,Carrot,Grade A,2026-07-30,2585.51,3628.43,2985.47
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Carrot,8,Carrot,Grade A,2026-08-14,2336.22,3578.92,2995.15
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Carrot,8,Carrot,Grade A,2026-02-04,2880.35,4128.47,3553.39
+Telangana,Hyderabad,RYTHU BAZAR MEHDIPATNAM,Carrot,8,Carrot,Grade A,2026-07-23,1701.34,1808.18,1766.31
+Telangana,Siddipet,Siddipet(Rythu Bazar) ,Carrot,8,Carrot,Grade A,2026-03-26,2527.29,3629.3,2974.84
+Telangana,Ranga Reddy,"Saroornagar,RBZ",Carrot,8,Other,Medium,2026-11-11,1700.45,1812.93,1761.56
+Telangana,Nalgonda,Venkateswarnagar APMC,Carrot,8,Carrot,Grade A,2026-05-05,1844.9,2095.92,1953.23
+Telangana,Hyderabad,RYTHU BAZAR FALAKNUMA,Carrot,8,Carrot,Grade A,2026-01-26,2002.36,2122.77,2072.54
+Telangana,Nalgonda,Venkateswarnagar APMC,Carrot,8,Carrot,Grade A,2026-03-30,2103.84,2384.02,2236.51
+Telangana,Nalgonda,Venkateswarnagar APMC,Carrot,8,Carrot,Grade A,2026-06-26,2108.43,2355.15,2239.4
+Telangana,Ranga Reddy,"Vanasthalipuram,RBZ",Carrot,8,Carrot,Grade A,2026-02-11,1746.45,1872.92,1820.35
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-04-03,7910.32,10056.85,9551.23
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-07-09,7497.41,9740.17,9278.16
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-07-30,7909.33,9375.01,8855.67
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-11-14,7725.62,9436.44,8835.93
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-07-20,7803.22,10020.75,9533.25
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-11-26,8146.28,9887.86,9350.13
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-02-19,7915.5,9516.86,9067.34
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-06-28,9087.87,10872.5,10291.73
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-04-04,8361.12,9891.9,9434.6
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-06-24,6966.02,8821.11,8413.08
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-05-08,8316.91,10101.26,9529.61
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-02-22,8386.68,10681.54,10022.19
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-06-24,8006.41,10103.66,9469.36
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-05-06,7513.35,9903.47,9352.83
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-03-22,8308.25,9907.41,9407.88
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-06-03,7612.75,9257.48,8846.47
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-06-01,8097.94,10175.52,9841.75
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-08-15,6878.09,8910.3,8481.97
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-07-01,7511.6,9401.2,8952.34
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-08-03,7580.59,8895.01,8485.5
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-07-27,7788.81,9711.79,9231.09
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-06-30,7597.85,9294.32,8798.45
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-09-16,7339.43,9392.16,8877.66
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-07-15,6648.87,8424.15,7965.92
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-01-18,8231.72,10069.4,9517.63
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-05-21,9232.27,11110.48,10499.4
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-11-21,7049.09,8889.68,8543.57
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-07-05,8335.81,10480.35,9879.66
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-10-13,7474.72,9273.97,8860.43
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-05-06,8633.38,10565.31,9988.66
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-05-10,8242.64,9994.52,9492.67
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-03-16,9216.11,11116.03,10375.55
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-07-12,7940.47,9266.51,8907.36
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-09-24,7916.5,10123.38,9533.42
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-11-09,7767.52,9368.92,8943.55
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-01-21,8982.61,11400.19,10798.16
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-09-11,7892.94,10043.05,9454.8
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-11-06,7865.45,9363.7,8932.82
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-06-20,8007.12,10053.97,9556.69
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-07-15,6985.9,8559.11,8233.95
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-01-20,7123.46,8730.12,8388.05
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-02-23,9110.59,10999.19,10311.51
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-10-19,7859.98,9449.23,8834.83
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-06-22,8098.71,9804.18,9315.65
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-01-03,7641.01,9770.15,9246.43
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-05-08,8851.4,10806.87,10179.33
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-10-31,6887.1,8795.18,8440.67
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-08-26,8527.15,10119.11,9699.42
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-01-22,7458.18,9740.27,9184.93
+Telangana,Nagarkurnool,Nagarkurnool APMC,Groundnut,9,Local,Local,2026-04-16,8145.86,10260.85,9606.1
+Telangana,Rajanna Siricilla,Konaraopet APMC,Paddy(Fine/Superfine/Grade A),10,I.R. 64,Grade Range-1,2026-09-03,2203.15,2812.78,2305.56
+Telangana,Siddipet,Gajwel APMC,Paddy(Common),11,Paddy,Local,2026-08-26,2724.98,2848.6,2781.03
+Telangana,Rajanna Siricilla,Veernapalli APMC,Paddy(Fine/Superfine/Grade A),10,MTU-1010,FAQ,2026-09-10,2528.38,3105.53,2610.86
+Telangana,Rajanna Siricilla,Veernapalli APMC,Paddy(Fine/Superfine/Grade A),10,MTU-1010,FAQ,2026-05-11,2581.94,3261.15,2673.08
+Telangana,Rajanna Siricilla,Pothgal APMC,Paddy(Fine/Superfine/Grade A),10,MTU-1010,FAQ,2026-03-14,2715.8,3314.59,2773.19
+Telangana,Rajanna Siricilla,Racharla Boppapur APMC,Paddy(Fine/Superfine/Grade A),10,MTU-1010,FAQ,2026-09-11,2322.33,2925.27,2397.76
+Telangana,Jogulamba Gadwal,Alampur APMC,Paddy(Fine/Superfine/Grade A),10,Common,Grade Range-1,2026-09-05,3388.43,4308.16,3815.24
+Telangana,Nagarkurnool,Nagarkurnool APMC,Paddy(Fine/Superfine/Grade A),10,Sona Mahsuri,Local,2026-04-17,2650.94,3635.6,3398.64
+Telangana,Peddapalli,Dharmaram APMC,Paddy(Fine/Superfine/Grade A),10,B P T,Non-FAQ,2026-03-04,3187.09,3371.98,3264.17
+Telangana,Bhupalapally,Kataram APMC,Paddy(Common),11,Paddy,Grade Range-1,2026-11-04,2606.82,2772.26,2698.92
+Telangana,Siddipet,Gajwel APMC,Paddy(Common),11,Paddy,Local,2026-02-19,2730.18,2876.09,2805.3
+Telangana,Rajanna Siricilla,Rudrangi APMC,Paddy(Common),11,1001,Grade Range-1,2026-07-17,2331.54,2471.6,2396.26
+Telangana,Rajanna Siricilla,Rudrangi APMC,Paddy(Common),11,1001,Grade Range-1,2026-03-09,2427.66,2539.78,2480.1
+Telangana,Rajanna Siricilla,Racharla Boppapur APMC,Paddy(Fine/Superfine/Grade A),10,MTU-1010,FAQ,2026-01-09,2635.32,3330.62,2730.02
+Telangana,Medak,Narsapur APMC,Paddy(Common),11,MTU-1008,Grade Range-1,2026-10-06,2217.68,2355.61,2293.45
+Telangana,Nagarkurnool,Nagarkurnool APMC,Paddy(Fine/Superfine/Grade A),10,Sona Mahsuri,Local,2026-10-08,2668.91,3433.26,3279.37
+Telangana,Bhadradri Kothagudem,Burgampadu APMC,Paddy(Fine/Superfine/Grade A),10,Samba Masuri,FAQ,2026-01-03,2636.1,2785.56,2699.71
+Telangana,Khammam,Sattupally APMC,Paddy(Fine/Superfine/Grade A),10,Samba Masuri,Non-FAQ,2026-07-30,2665.99,3173.61,2988.02
+Telangana,Rajanna Siricilla,Rudrangi APMC,Paddy(Common),11,1001,Grade Range-1,2026-09-22,2271.47,2409.15,2338.47
+Telangana,Rajanna Siricilla,Vemulawada APMC,Paddy(Fine/Superfine/Grade A),10,I.R. 64,Grade Range-1,2026-05-22,2505.24,3179.22,2605.92
+Telangana,Nagarkurnool,Nagarkurnool APMC,Paddy(Fine/Superfine/Grade A),10,Sona Mahsuri,Local,2026-08-14,2808.88,3833.65,3601.12
+Telangana,Bhadradri Kothagudem,Burgampadu APMC,Paddy(Fine/Superfine/Grade A),10,Samba Masuri,FAQ,2026-11-09,2140.86,2276.89,2209.41
+Telangana,Bhupalapally,Bhupalapally APMC,Paddy(Common),11,Sannalu,Grade Range-1,2026-05-21,2819.59,2977.15,2912.81
+Telangana,Bhadradri Kothagudem,Burgampadu APMC,Paddy(Fine/Superfine/Grade A),10,Samba Masuri,FAQ,2026-05-30,2626.93,2737.72,2685.81
+Telangana,Peddapalli,Manthani APMC,Paddy(Fine/Superfine/Grade A),10,B P T,Local,2026-06-05,2284.22,2453.41,2373.42
+Telangana,Siddipet,Bejjenki APMC,Paddy(Fine/Superfine/Grade A),10,Common,FAQ,2026-05-08,2370.98,2503.57,2430.38
+Telangana,Bhadradri Kothagudem,Dammapet APMC,Paddy(Common),11,Paddy,FAQ,2026-07-29,2252.17,2527.51,2380.93
+Telangana,Warangal,Cherial APMC,Paddy(Fine/Superfine/Grade A),10,I.R. 64,Local,2026-07-10,2309.51,2932.65,2638.35
+Telangana,Siddipet,Gajwel APMC,Paddy(Common),11,Paddy,Local,2026-07-17,2979.09,3205.93,3099.26
+Telangana,Rajanna Siricilla,Konaraopet APMC,Paddy(Common),11,Paddy,Grade Range-1,2026-07-17,2245.77,2404.91,2307.95
+Telangana,Siddipet,Bejjenki APMC,Paddy(Fine/Superfine/Grade A),10,Common,FAQ,2026-02-08,2290.27,2419.08,2350.79
+Telangana,Bhadradri Kothagudem,Nuguru Charla APMC,Paddy(Fine/Superfine/Grade A),10,1001,FAQ,2026-03-20,2639.24,2900.26,2788.36
+Telangana,Khammam,Nelakondapally APMC,Paddy(Fine/Superfine/Grade A),10,B P T,FAQ,2026-09-20,2228.72,2715.79,2524.79
+Telangana,Khammam,Sattupally APMC,Paddy(Fine/Superfine/Grade A),10,Samba Masuri,Non-FAQ,2026-09-22,2442.28,3054.95,2931.56
+Telangana,Rajanna Siricilla,Racharla Boppapur APMC,Paddy(Fine/Superfine/Grade A),10,MTU-1010,FAQ,2026-07-02,2358.8,3002.44,2461.02
+Telangana,Jogulamba Gadwal,Alampur APMC,Paddy(Fine/Superfine/Grade A),10,Common,Grade Range-1,2026-08-23,2732.24,3841.03,3300.0
+Telangana,Siddipet,Gajwel APMC,Paddy(Common),11,Paddy,Local,2026-03-07,3072.55,3311.77,3195.54
+Telangana,Siddipet,Dubbak APMC,Paddy(Fine/Superfine/Grade A),10,I.R. 64,FAQ,2026-10-16,2608.49,2729.22,2668.97
+Telangana,Rajanna Siricilla,Konaraopet APMC,Paddy(Fine/Superfine/Grade A),10,I.R. 64,Grade Range-1,2026-11-17,2250.85,2763.23,2354.7
+Telangana,Bhupalapally,Bhupalapally APMC,Paddy(Common),11,Sannalu,Grade Range-1,2026-09-12,2566.48,2697.13,2619.39
+Telangana,Peddapalli,Manthani APMC,Paddy(Fine/Superfine/Grade A),10,B P T,Local,2026-02-06,2684.18,2844.46,2753.51
+Telangana,Medak,Narsapur APMC,Paddy(Common),11,MTU-1008,Grade Range-1,2026-11-24,2263.96,2386.39,2313.06
+Telangana,Bhadradri Kothagudem,Burgampadu APMC,Paddy(Fine/Superfine/Grade A),10,Samba Masuri,FAQ,2026-08-04,2402.78,2549.51,2470.92
+Telangana,Rajanna Siricilla,Ellanthakunta APMC,Paddy(Fine/Superfine/Grade A),10,MTU-1010,FAQ,2026-01-23,2555.79,3221.66,2640.71
+Telangana,Rajanna Siricilla,Vemulawada APMC,Paddy(Fine/Superfine/Grade A),10,I.R. 64,Grade Range-1,2026-01-17,2153.95,2718.45,2228.24
+Telangana,Khammam,Sattupally APMC,Paddy(Fine/Superfine/Grade A),10,Samba Masuri,Non-FAQ,2026-03-08,2458.73,3081.96,2910.06
+Telangana,Khammam,Sattupally APMC,Paddy(Fine/Superfine/Grade A),10,Samba Masuri,Non-FAQ,2026-04-17,3056.59,3634.56,3449.77
+Telangana,Rajanna Siricilla,Konaraopet APMC,Paddy(Fine/Superfine/Grade A),10,I.R. 64,Grade Range-1,2026-07-04,2250.11,2835.81,2324.43
+Telangana,Mancherial,Chennur APMC,Paddy(Common),11,Paddy,FAQ,2026-08-19,2621.31,2767.75,2702.33
+Telangana,Warangal,Cherial APMC,Paddy(Fine/Superfine/Grade A),10,I.R. 64,Local,2026-11-20,2317.68,3125.19,2687.81

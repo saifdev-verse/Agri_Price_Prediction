@@ -1,0 +1,78 @@
+Commodity,Driver,Correlation,Observations
+Brinjal,Production,-0.5674024986524552,50
+Brinjal,Yield,-0.3320368844046415,50
+Brinjal,Rainfall,-0.06515628179085907,50
+Brinjal,Temperature,-0.025066872206859447,50
+Brinjal,Crop_Loss,0.012712153284915083,50
+Brinjal,Available_Stock,-0.369287350974531,50
+Brinjal,Supply_Change,-0.3347500929159044,50
+Cabbage,Production,0.018235789651490218,50
+Cabbage,Yield,0.08593621293036671,50
+Cabbage,Rainfall,-0.07115854340054613,50
+Cabbage,Temperature,0.15829234655771068,50
+Cabbage,Crop_Loss,-0.19675133434880568,50
+Cabbage,Available_Stock,0.02349702282586951,50
+Cabbage,Supply_Change,0.218816439521051,50
+Carrot,Production,-0.17470877377060842,50
+Carrot,Yield,-0.8770459569752663,50
+Carrot,Rainfall,0.11615011350674899,50
+Carrot,Temperature,0.09131970677327299,50
+Carrot,Crop_Loss,0.011321434527628873,50
+Carrot,Available_Stock,-0.10801857049388686,50
+Carrot,Supply_Change,-0.25188486361026347,50
+Cauliflower,Production,-0.4364010053804243,49
+Cauliflower,Yield,-0.16991372275148506,49
+Cauliflower,Rainfall,-0.09322564900604717,49
+Cauliflower,Temperature,0.016292559149429633,49
+Cauliflower,Crop_Loss,-0.12840117170885335,49
+Cauliflower,Available_Stock,-0.0267032668151118,49
+Cauliflower,Supply_Change,-0.00935553682708899,49
+Green Chilli,Production,0.20866121313570796,49
+Green Chilli,Yield,0.04984385622212766,49
+Green Chilli,Rainfall,-0.012342216124337982,49
+Green Chilli,Temperature,-0.03820102888599557,49
+Green Chilli,Crop_Loss,0.17516986201207957,49
+Green Chilli,Available_Stock,0.21706474878182083,49
+Green Chilli,Supply_Change,0.04891659307408651,49
+Groundnut,Production,,46
+Groundnut,Yield,,46
+Groundnut,Rainfall,-0.2132215656173953,46
+Groundnut,Temperature,-0.005531574992193774,46
+Groundnut,Crop_Loss,0.2480456173127598,46
+Groundnut,Available_Stock,-0.2795867677777594,46
+Groundnut,Supply_Change,-0.0808801924244745,46
+Onion,Production,-0.3408529375105225,48
+Onion,Yield,-0.32967687638829435,48
+Onion,Rainfall,0.10414437527476644,48
+Onion,Temperature,0.10252851849581392,48
+Onion,Crop_Loss,0.12381210789953145,48
+Onion,Available_Stock,0.08604089654755719,48
+Onion,Supply_Change,-0.04398866028998276,48
+Paddy(Common),Production,-0.4279633504539319,14
+Paddy(Common),Yield,-0.4106008480990725,14
+Paddy(Common),Rainfall,0.015569408692187136,14
+Paddy(Common),Temperature,0.22118032048091382,14
+Paddy(Common),Crop_Loss,-0.11837679776614511,14
+Paddy(Common),Available_Stock,-0.1980048653038778,14
+Paddy(Common),Supply_Change,-0.019855968310558317,14
+Paddy(Fine/Superfine/Grade A),Production,0.057770650355752726,35
+Paddy(Fine/Superfine/Grade A),Yield,-0.2038231628571183,35
+Paddy(Fine/Superfine/Grade A),Rainfall,-0.14651256428461298,35
+Paddy(Fine/Superfine/Grade A),Temperature,0.19119028822705525,35
+Paddy(Fine/Superfine/Grade A),Crop_Loss,0.18321306589409805,35
+Paddy(Fine/Superfine/Grade A),Available_Stock,0.14369910036371542,35
+Paddy(Fine/Superfine/Grade A),Supply_Change,0.04438519216388961,35
+Potato,Production,-0.5541922799942702,50
+Potato,Yield,-0.029789484824250374,50
+Potato,Rainfall,-0.12926336377696088,50
+Potato,Temperature,0.169842774262805,50
+Potato,Crop_Loss,0.044306890884000374,50
+Potato,Available_Stock,-0.13140083188426446,50
+Potato,Supply_Change,-0.0016124570020411917,50
+Tomato,Production,-0.05260758110475461,50
+Tomato,Yield,-0.5407277704148661,50
+Tomato,Rainfall,-0.10624862180052035,50
+Tomato,Temperature,-0.06159360224847167,50
+Tomato,Crop_Loss,-0.15754556616657062,50
+Tomato,Available_Stock,-0.028201521028711273,50
+Tomato,Supply_Change,-0.018565378235127793,50

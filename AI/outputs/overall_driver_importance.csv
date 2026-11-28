@@ -1,0 +1,34 @@
+Driver,Importance
+Yield_Kg_Per_Hectare,0.2981667348636863
+Production_Tonnes,0.25331364585790594
+Commodity_Groundnut,0.24120402776361397
+District_Nagarkurnool,0.10043281694420549
+District_Adilabad,0.05434452433515155
+Commodity_Cabbage,0.009320852342728376
+Supply_Change_Pct,0.009176707756084581
+District_Khammam,0.004927643459347967
+Temperature,0.004649594006652119
+Rainfall,0.0035290384954923385
+Day_of_Year,0.0032419967955094517
+Available_Stock,0.0031441349968128465
+Commodity_Tomato,0.0029157968686256337
+Crop_Loss_Pct,0.0025997878885531734
+Market_Arrivals,0.002482607090173881
+Commodity_Brinjal,0.002265944940794832
+District_Siddipet,0.001255259256843317
+District_Mahbubnagar,0.0007161049417141971
+Month,0.0006702436761714603
+District_Ranga Reddy,0.00043992797030227874
+Commodity_Onion,0.00035301140196120187
+District_Hyderabad,0.00025825260137312826
+Commodity_Cauliflower,0.0001456512134625774
+Commodity_Paddy(Fine/Superfine/Grade A),0.00012326733328515898
+District_Nalgonda,9.781428862178081e-05
+Commodity_Green Chilli,8.80170412100192e-05
+Commodity_Carrot,7.327577636783328e-05
+Commodity_Potato,5.84280563764343e-05
+District_Rajanna Siricilla,4.878259602043317e-06
+District_Peddapalli,1.3777370069771249e-08
+Commodity_Paddy(Common),0.0
+District_Bhadradri Kothagudem,0.0
+State_Telangana,0.0
